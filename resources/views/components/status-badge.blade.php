@@ -2,9 +2,9 @@
 
 @php
     $map = [
-        'sepi' => ['label' => 'Sepi', 'class' => 'bg-aqua-soft text-aqua-dark border-aqua/30'],
-        'sedang' => ['label' => 'Sedang', 'class' => 'bg-amber-100 text-amber-800 border-amber-200'],
-        'penuh' => ['label' => 'Penuh', 'class' => 'bg-berry-soft text-berry-dark border-berry/30'],
+        'sepi' => ['label' => 'Sepi', 'class' => 'bg-sage-100 text-sage-800 border-sage-300'],
+        'sedang' => ['label' => 'Sedang', 'class' => 'bg-coffee-100 text-coffee-800 border-coffee-300'],
+        'penuh' => ['label' => 'Penuh', 'class' => 'bg-warm-100 text-warm-800 border-warm-300'],
     ];
     $current = $map[$status] ?? $map['sepi'];
 @endphp

@@ -4,7 +4,9 @@
       "Exec(vendor/bin/pint)",
       "Exec(sleep)",
       "Exec(curl)",
-      "Exec(sed)"
+      "Exec(sed)",
+      "Exec(mkdir)",
+      "Exec(rm)"
     ]
   }
 }
