@@ -24,5 +24,6 @@ Route::middleware('auth')->prefix('admin')->name('admin.')->group(function () {
     Route::resource('warkops', AdminWarkopController::class)->except(['show']);
     Route::get('facilities', [AdminFacilityController::class, 'index'])->name('facilities.index');
     Route::post('facilities', [AdminFacilityController::class, 'store'])->name('facilities.store');
+    Route::put('facilities/{facility}', [AdminFacilityController::class, 'update'])->name('facilities.update');
     Route::delete('facilities/{facility}', [AdminFacilityController::class, 'destroy'])->name('facilities.destroy');
 });

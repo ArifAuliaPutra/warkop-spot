@@ -6,7 +6,8 @@
       "Exec(curl)",
       "Exec(sed)",
       "Exec(mkdir)",
-      "Exec(rm)"
+      "Exec(rm)",
+      "Exec(exit)"
     ]
   }
 }

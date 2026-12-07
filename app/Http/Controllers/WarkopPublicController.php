@@ -18,7 +18,7 @@ class WarkopPublicController extends Controller
     public function index(Request $request): View
     {
         $query = Warkop::query()
-            ->with(['facilities', 'reports' => fn ($q) => $q->latest()->limit(1)]);
+            ->with(['facilities', 'latestReport']);
 
         if ($request->filled('q')) {
             $keyword = $request->string('q')->toString();

@@ -188,7 +188,7 @@
                 {{-- Copyright --}}
                 <div class="text-center md:text-right">
                     <p class="text-sm text-coffee-100">&copy; {{ date('Y') }} WarkopSpot — Radar Colokan & Keramaian Warkop untuk Mahasiswa Nugas.</p>
-                    <p class="text-xs text-coffee-300 mt-1">Dibuat dengan untuk kampus di Banda Aceh.</p>
+                    <p class="text-xs text-coffee-300 mt-1">Dibuat untuk mahasiswa kuwar kuwar di Banda Aceh.</p>
                 </div>
             </div>
         </div>

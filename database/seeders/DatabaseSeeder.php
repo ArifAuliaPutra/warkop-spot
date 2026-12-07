@@ -121,15 +121,18 @@ class DatabaseSeeder extends Seeder
             $warkop = Warkop::create($data);
             $warkop->facilities()->attach($facilityIds);
 
-            foreach ($reports as $report) {
-                Report::create([
+            foreach ($reports as $reportData) {
+                $timestamp = now()->subHours($reportData['hours_ago']);
+
+                $report = new Report([
                     'warkop_id' => $warkop->id,
-                    'reporter_name' => $report['reporter_name'],
-                    'status' => $report['status'],
-                    'note' => $report['note'],
-                    'created_at' => now()->subHours($report['hours_ago']),
-                    'updated_at' => now()->subHours($report['hours_ago']),
+                    'reporter_name' => $reportData['reporter_name'],
+                    'status' => $reportData['status'],
+                    'note' => $reportData['note'],
                 ]);
+                $report->created_at = $timestamp;
+                $report->updated_at = $timestamp->copy();
+                $report->save();
             }
         }
     }

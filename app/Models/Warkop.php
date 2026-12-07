@@ -6,6 +6,7 @@ use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsToMany;
 use Illuminate\Database\Eloquent\Relations\HasMany;
+use Illuminate\Database\Eloquent\Relations\HasOne;
 
 #[Fillable(['name', 'area', 'address', 'outlet_estimate', 'open_hours', 'current_status'])]
 class Warkop extends Model
@@ -16,6 +17,14 @@ class Warkop extends Model
     public function facilities(): BelongsToMany
     {
         return $this->belongsToMany(Facility::class, 'warkop_facility')->withTimestamps();
+    }
+
+    /**
+     * Get the latest report for the warkop.
+     */
+    public function latestReport(): HasOne
+    {
+        return $this->hasOne(Report::class)->latestOfMany('created_at');
     }
 
     /**

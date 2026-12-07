@@ -117,7 +117,7 @@
                     </div>
 
                     <div class="mt-auto pt-3 border-t border-earth-200 flex items-center justify-between text-xs text-warmgray-400">
-                        <span>{{ $warkop->reports->first()?->created_at?->diffForHumans() ?? 'Belum ada laporan' }}</span>
+                        <span>{{ $warkop->latestReport?->created_at?->diffForHumans() ?? 'Belum ada laporan' }}</span>
                         <span class="font-bold text-coffee-600 group-hover:translate-x-0.5 transition-transform">Detail →</span>
                     </div>
                 </a>
