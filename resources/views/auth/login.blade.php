@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Login Admin')
+@section('title', 'Masuk ke Akun')
 
 @section('content')
 <div class="min-h-[calc(100vh-8rem)] flex items-center justify-center px-4 py-10">
@@ -8,8 +8,8 @@
         <div class="bg-beige rounded-2xl border border-earth-200 shadow-lg p-8">
             <div class="text-center mb-6">
                 <img src="{{ asset('images/Logo WarkopSpot_ Kopi dan Peta Lokasi.png') }}" alt="WarkopSpot Logo" class="w-16 h-16 mx-auto mb-3 object-contain drop-shadow-sm">
-                <h1 class="text-2xl font-display font-extrabold text-coffee-900">Login Admin</h1>
-                <p class="text-sm text-warmgray-500 mt-1">Masuk untuk mengelola data warkop & fasilitas.</p>
+                <h1 class="text-2xl font-display font-extrabold text-coffee-900">Masuk ke Akun</h1>
+                <p class="text-sm text-warmgray-500 mt-1">Masuk untuk mengakses halaman kelola data warkop dan fasilitas.</p>
             </div>
 
             <div class="mb-5 rounded-xl border border-coffee-300/30 bg-coffee-50 px-4 py-3 text-xs text-coffee-800">

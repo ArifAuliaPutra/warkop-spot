@@ -122,7 +122,7 @@
                             <button type="submit" class="px-4 py-2 rounded-lg text-sm font-semibold bg-earth-100 text-coffee-800 hover:bg-earth-200 transition">Logout</button>
                         </form>
                     @else
-                        <a href="{{ route('login') }}" class="px-4 py-2 rounded-lg text-sm font-semibold text-warmgray-600 hover:bg-coffee-100 transition">Login Admin</a>
+                        <a href="{{ route('login') }}" class="px-4 py-2 rounded-lg text-sm font-semibold text-warmgray-600 hover:bg-coffee-100 transition">Login</a>
                         <a href="{{ route('register') }}" class="px-4 py-2 rounded-lg text-sm font-semibold bg-warm-500 text-white hover:bg-warm-600 transition">Daftar</a>
                     @endauth
                 </div>
